@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird Game</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐦</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="description"
+        content="A premium, modern Flappy Bird experience built with pure HTML, CSS, and JavaScript.">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-overlay">
+            <div id="start-screen" class="overlay-panel">
+                <h1>FLAPPY BIRD</h1>
+                <p>Tap Space or Click to Jump</p>
+                <button id="start-btn">START GAME</button>
+                <div class="start-footer">
+                    <button id="main-settings-btn" class="icon-btn">⚙️ Settings</button>
+                </div>
+            </div>
+
+            <div id="settings-panel" class="overlay-panel hidden">
+                <h3>SETTINGS</h3>
+                <div class="setting-item">
+                    <span>Sound Effects</span>
+                    <label class="switch">
+                        <input type="checkbox" id="sound-toggle" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <button id="close-settings">BACK</button>
+            </div>
+
+            <div id="game-over-screen" class="overlay-panel hidden">
+                <h2>GAME OVER</h2>
+                <div class="score-container">
+                    <div class="score-card">
+                        <span class="label">SCORE</span>
+                        <span id="final-score">0</span>
+                    </div>
+                    <div class="score-card">
+                        <span class="label">BEST</span>
+                        <span id="best-score">0</span>
+                    </div>
+                </div>
+                <button id="restart-btn">RETRY</button>
+            </div>
+
+            <div id="hud" class="hidden">
+                <div id="current-score">0</div>
+                <button id="settings-btn" title="Settings">⚙️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
